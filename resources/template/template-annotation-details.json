@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "sourceSha256": "4bb70ccc7384d59892bb7e404d116d27948eada8f13d347b7aa3a8e206dd7bf3",
+  "provenance": {
+    "annotationReferenceSha256": "04ea58d40b6c1878827f7402b011ee9d3c5e92c0639f102b20b5e46961b78ed9",
+    "nativeStylesSha256": "4f57a4b9cf47f5c0b8af53c2a05362f25499746708a6ef24b5a9293adcd8a0a4",
+    "sourceEdited": false,
+    "source": "Revit family/type API; unsaved probe did not complete"
+  },
+  "grid": {
+    "typeId": 341,
+    "family": "符号单圈轴号",
+    "symbolId": 155799,
+    "symbolType": "宽度系数 0.65",
+    "radiusMm": 4,
+    "labelTypeId": 280164,
+    "labelTypeName": "RomanD 4.5mm - 0.65",
+    "labelElementId": 280307,
+    "text": {
+      "font": "宋体",
+      "heightMm": 4.499999999999999,
+      "widthFactor": 0.65,
+      "bold": false,
+      "italic": false,
+      "color": "#000000",
+      "horizontal": "Center",
+      "vertical": "Middle",
+      "offsetMm": {
+        "x": -0.006965889196763246,
+        "y": -0.3684468277391854
+      },
+      "baseDirection": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "upDirection": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      }
+    }
+  },
+  "dimensionTick": {
+    "id": 258,
+    "name": "对角线 3mm",
+    "sizeMm": 2.9999999999999996,
+    "style": 0,
+    "centered": false,
+    "filled": false,
+    "geometryVerified": false
+  }
+}

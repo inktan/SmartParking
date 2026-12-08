@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "sourceTemplate": "地库强排模板_.rte",
+  "sourceSha256": "4bb70ccc7384d59892bb7e404d116d27948eada8f13d347b7aa3a8e206dd7bf3",
+  "captureFile": "地库强排模板_只读提取.rte",
+  "captureSha256": "4bb70ccc7384d59892bb7e404d116d27948eada8f13d347b7aa3a8e206dd7bf3",
+  "rawSceneSha256": "23ef1b2ef33b8adb4ecdc21fa845067c86a4f30ed27dc2dd7e09111e4e8a28e5",
+  "exportedUtc": "/Date(1793096039295)/",
+  "revit": "2024",
+  "units": "mm",
+  "view": {
+    "id": 312,
+    "name": "标高 1",
+    "scale": 500
+  },
+  "counts": {
+    "items": 456,
+    "familyTypes": 70,
+    "placedGeometryTypes": 20,
+    "filledRegionTypes": 22,
+    "lineStyles": 50,
+    "textTypes": 8,
+    "dimensionTypes": 12,
+    "gridTypes": 1,
+    "linePatterns": 56
+  },
+  "files": {
+    "template-scene.json": {
+      "sha256": "12d4df5dea91fa6a61bc291342d42e2804be0092fbdc7b9d4f13122e3aa587a9",
+      "bytes": 454044
+    },
+    "template-view.png": {
+      "sha256": "2c586744ffc226a8a78f5d0199b643e018f16e3a0b936fa751920ec9834794d8",
+      "bytes": 1512682,
+      "width": 6000,
+      "height": 7703
+    },
+    "template-native-styles.json": {
+      "sha256": "a1002b8e56b149bcfa4d283d5c2f5b8e08095b6b267ef7ef69f94f9c98a9445d",
+      "bytes": 66355
+    },
+    "template-annotation-details.json": {
+      "sha256": "5b0b869af6b69e65ceebb0ccef9dab4147ff85289569ef26d6c000aeb09f70f3",
+      "bytes": 1367
+    }
+  },
+  "limitations": [
+    "Only placed family types have extracted geometry.",
+    "Native text, dimension and grid types, line-pattern segments, and the linked grid-label font/anchor are captured. Tick geometry and physical pen widths remain incomplete.",
+    "Original extraction warnings are retained in template-scene.json."
+  ],
+  "changes": [
+    "source path reduced to filename; all measured geometry, parameters, styles and warnings preserved"
+  ]
+}

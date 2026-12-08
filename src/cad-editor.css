@@ -1,0 +1,304 @@
+.cad-editor-ui {
+  position: absolute;
+  z-index: 8;
+  top: 8px;
+  left: 8px;
+  max-width: min(1040px, calc(100% - 70px));
+  pointer-events: none;
+  font-size: 11px;
+}
+.drawing-tools-ribbon {
+  flex: 0 0 auto;
+  padding: 6px 8px;
+  background: #f7f7f5;
+  border-bottom: 1px solid #deded8;
+  max-height: 220px;
+  overflow: auto;
+}
+.drawing-tools-ribbon[hidden] {
+  display: none;
+}
+.drawing-tools-ribbon > .cad-editor-ui {
+  position: static;
+  max-width: none;
+  pointer-events: auto;
+}
+.drawing-tools-ribbon .cad-tool-strip {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.drawing-tools-ribbon .cad-collapse {
+  display: none;
+}
+html.theme-dark .drawing-tools-ribbon {
+  background: #222831;
+  border-color: #424852;
+}
+.cad-tool-strip,
+.cad-command-panel {
+  pointer-events: auto;
+  background: rgba(255, 255, 255, 0.96);
+  color: #343434;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px #0001;
+}
+.cad-tool-strip {
+  display: flex;
+  align-items: stretch;
+  gap: 4px;
+  padding: 4px 5px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.cad-editor-ui button {
+  padding: 4px 7px;
+  min-height: 25px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  white-space: nowrap;
+}
+.cad-editor-ui button[aria-pressed="true"] {
+  background: #fff0df;
+  color: #a74c00;
+  border-color: #f3a34e;
+}
+.cad-editor-ui button:hover {
+  background: #fff0df;
+}
+.cad-editor-ui .cad-collapse {
+  flex: 0 0 32px;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 4px 2px;
+  font-size: 10px;
+}
+.cad-collapse-symbol {
+  font-size: 16px;
+  line-height: 1;
+}
+.cad-ribbon-group {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 auto;
+  padding: 0 6px;
+  border-right: 1px solid #8883;
+}
+.cad-ribbon-group:last-child {
+  border-right: 0;
+  padding-right: 2px;
+}
+.cad-group-body {
+  display: flex;
+  align-items: stretch;
+  gap: 2px;
+  height: 66px;
+}
+.cad-group-caption {
+  text-align: center;
+  color: #7b8186;
+  font-size: 10px;
+  line-height: 17px;
+}
+.cad-editor-ui .cad-tool-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cad-editor-ui .cad-tool-large {
+  flex-direction: column;
+  gap: 5px;
+  width: 48px;
+  padding: 6px 3px;
+  font-size: 11px;
+}
+.cad-tool-icon {
+  display: block;
+  flex: 0 0 auto;
+  color: #5d8caa;
+}
+.cad-small-tools {
+  display: grid;
+  grid-template-rows: repeat(3, 22px);
+  grid-auto-flow: column;
+  align-items: stretch;
+  column-gap: 4px;
+  margin-left: 5px;
+}
+.cad-small-tools-short {
+  grid-template-rows: repeat(2, 28px);
+  align-content: center;
+}
+.cad-editor-ui .cad-tool-compact {
+  justify-content: flex-start;
+  gap: 5px;
+  min-height: 22px;
+  padding: 1px 5px;
+  font-size: 11px;
+}
+.cad-tool-compact .cad-tool-icon {
+  width: 16px;
+  height: 16px;
+}
+.cad-tool-button[aria-pressed="true"] .cad-tool-icon {
+  color: #db7300;
+}
+.cad-tool-button:focus-visible,
+.cad-collapse:focus-visible {
+  outline: 2px solid #e78922;
+  outline-offset: -2px;
+}
+.cad-assist-label {
+  color: #7b8186;
+  padding-right: 8px;
+  border-right: 1px solid #8884;
+}
+.cad-command-panel {
+  margin-top: 0;
+  padding: 6px 8px;
+  width: max-content;
+  max-width: 100%;
+  max-height: min(290px, 45vh);
+  overflow: auto;
+}
+.cad-floating-command {
+  position: absolute;
+  z-index: 2;
+  width: 340px;
+  max-width: calc(100vw - 32px);
+  max-height: calc(100vh - 80px);
+  overflow: auto;
+  pointer-events: auto;
+  padding: 8px 10px;
+  border: 1px solid #d6c2a9;
+  border-radius: 6px;
+  background: rgba(255, 252, 247, 0.97);
+  color: #343434;
+  box-shadow: 0 3px 12px #0002;
+  font-variant-numeric: tabular-nums;
+}
+.cad-floating-command .cad-operation-options {
+  margin-top: 0;
+}
+.cad-floating-command.cad-following-pointer {
+  pointer-events: none;
+}
+.cad-input-tip {
+  flex-basis: 100%;
+  color: #85715d;
+}
+.cad-floating-length {
+  display: block;
+  margin-top: 5px;
+  color: #a74c00;
+}
+html.theme-dark .cad-floating-command {
+  background: rgba(36, 33, 30, 0.97);
+  color: #e8e6e1;
+  border-color: #79634d;
+}
+html.theme-dark .cad-input-tip {
+  color: #b9aa99;
+}
+html.theme-dark .cad-floating-length {
+  color: #ffb16d;
+}
+.cad-editor-ui label {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  white-space: nowrap;
+}
+.cad-snap-options,
+.cad-operation-options,
+.cad-coordinates,
+.cad-length-input {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px 10px;
+}
+.cad-editor-ui input[type="number"] {
+  width: 76px;
+  padding: 3px 4px;
+  font: inherit;
+  background: transparent;
+  color: inherit;
+  border: 1px solid #bbb;
+  border-radius: 3px;
+}
+.cad-editor-ui input[type="checkbox"] {
+  margin: 0;
+  accent-color: #f07800;
+}
+.cad-operation-options,
+.cad-coordinates {
+  margin-top: 6px;
+}
+.cad-length-input {
+  margin-top: 6px;
+}
+.cad-editor-ui .cad-hint {
+  margin: 6px 0 0;
+  color: inherit;
+  font-size: 11px;
+}
+.cad-editor-ui .cad-error {
+  color: #bd3328;
+  margin: 6px 0 0;
+}
+html.theme-dark .cad-tool-strip,
+html.theme-dark .cad-command-panel {
+  background: rgba(33, 33, 36, 0.96);
+  color: #e8e6e1;
+  border-color: #555;
+}
+html.theme-dark .cad-editor-ui button[aria-pressed="true"],
+html.theme-dark .cad-editor-ui button:hover {
+  background: #51341c;
+  color: #ffb16d;
+}
+html.theme-dark .cad-editor-ui .cad-error {
+  color: #ffa69e;
+}
+html.theme-dark .cad-tool-icon {
+  color: #9bc7e3;
+}
+html.theme-dark .cad-tool-button[aria-pressed="true"] .cad-tool-icon {
+  color: #ffb16d;
+}
+html.theme-dark .cad-group-caption,
+html.theme-dark .cad-assist-label {
+  color: #a3a5ac;
+}
+.cad-live-length {
+  position: absolute;
+  z-index: 7;
+  pointer-events: none;
+  padding: 4px 8px;
+  border: 1px solid #f3a34e;
+  border-radius: 4px;
+  background: #fffaf3;
+  color: #8d4300;
+  box-shadow: 0 2px 8px #0001;
+  font: 12px/1.4 sans-serif;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.cad-live-length.cad-length-dark {
+  background: #2d251c;
+  color: #ffb16d;
+}
+@media print {
+  .cad-live-length,
+  .cad-editor-ui {
+    display: none;
+  }
+}

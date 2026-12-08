@@ -1,0 +1,32 @@
+{
+  "name": "smart-parking",
+  "version": "0.7.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "node --watch --watch-path=server --watch-path=vite.config.js server/index.js",
+    "build": "vite build",
+    "start": "node server/index.js --production",
+    "preview": "node server/index.js --production",
+    "test": "node --test tests/*.test.js",
+    "test:dwg": "node tests/dwg-roundtrip.mjs",
+    "storage:optimize": "node scripts/optimize-storage.mjs",
+    "package:source": "node scripts/package-source.mjs",
+    "format": "prettier --write src server tests vite.config.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "flatqueue": "^3.1.0",
+    "jsts": "^2.12.1",
+    "multer": "^2.0.2",
+    "rbush": "^4.0.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "prettier": "^3.6.2",
+    "vite": "^7.3.0"
+  }
+}

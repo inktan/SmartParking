@@ -1,0 +1,2 @@
+export const SCHEME_OBJECT_LIMIT = 100000;
+export const SCHEME_OBJECT_LIMIT_LABEL = "100,000";

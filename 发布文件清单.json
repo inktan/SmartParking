@@ -1,0 +1,832 @@
+{
+  "format": "smart-parking-source-v1",
+  "fileCount": 165,
+  "totalBytes": 3776978,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 139,
+      "sha256": "62baffd9191c6fec3e01efd8a25b63862c85b090f14b0ea23899c478315c7161"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1316,
+      "sha256": "fa2bf69dc93aa229db27ed10c36add290c51d7f3f386f0661eec0b7776b594e3"
+    },
+    {
+      "path": "package.json",
+      "bytes": 905,
+      "sha256": "ef36ab6468322d336454ee7d0ba24021b0469d7ed65b40d9d2c720ef34daabd8"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 72664,
+      "sha256": "4bdb0fc9ce1ab1a00c42cf7b83fa0bce669ab0452f9831adcbd53cd3f44cfc28"
+    },
+    {
+      "path": "requirements-cad.txt",
+      "bytes": 13,
+      "sha256": "e5c3c47f23d93e761687789fbe6e5b13528a0157df997455568dd90ec73d9676"
+    },
+    {
+      "path": "vite.config.js",
+      "bytes": 607,
+      "sha256": "07f66698e040a5c6650c506c9c6fb50877610a74592186c00439e84b755a688a"
+    },
+    {
+      "path": "启动地库智排.cmd",
+      "bytes": 363,
+      "sha256": "961c79fda8abd7d68bb6fa6cc8d99e2499f0a825c9aba0bb075a960d84ccbbc1"
+    },
+    {
+      "path": "项目说明.md",
+      "bytes": 7518,
+      "sha256": "f9f261d1e7d1097aca94aa071e60bcbca9983f293fd74b6b53ba17bd41d65a92"
+    },
+    {
+      "path": "src/app.js",
+      "bytes": 701595,
+      "sha256": "d230a22717da3310a4323621f0b55f64e10b79532a5b379066c5307209f848a4"
+    },
+    {
+      "path": "src/boundary-group-dialog.js",
+      "bytes": 2282,
+      "sha256": "2babb297614e5949e57742215ec43689524dc24d92455fef9b245213378d96ce"
+    },
+    {
+      "path": "src/boundary-groups.js",
+      "bytes": 404,
+      "sha256": "1f61688ef60e56788802331f702e20c74c400f027ba423afda59ca46eb7446ef"
+    },
+    {
+      "path": "src/boundary-measurements.js",
+      "bytes": 1530,
+      "sha256": "5b45cf5a249168e751fca797f172060dc49717ee557ebe12aaf72c829c4c81b1"
+    },
+    {
+      "path": "src/cad-editor.css",
+      "bytes": 6069,
+      "sha256": "758658dff7b5edbdaeb0ab3dc4195596ad55e6fea9e63c0c0f60374e08b90f7c"
+    },
+    {
+      "path": "src/cad-editor.js",
+      "bytes": 56089,
+      "sha256": "703b148d51cef1dfabd2a53957875c82cf29012138861b1622d9d9eb7f51d157"
+    },
+    {
+      "path": "src/cad-geometry.js",
+      "bytes": 27120,
+      "sha256": "e524e07abc7289145c73c3c402e299d97d7da821e0d1464ec5a9beb989f75a20"
+    },
+    {
+      "path": "src/cad-import.js",
+      "bytes": 1605,
+      "sha256": "150fc936c26cc80414947120309a444560b1f76f1e71863d6a86d30abcd5adfc"
+    },
+    {
+      "path": "src/cad-tool-icons.js",
+      "bytes": 3912,
+      "sha256": "8446d2f4bed4a0f11bc92a5f79eee944ffacc28a329c1be202b065663730771b"
+    },
+    {
+      "path": "src/calculation-monitor.js",
+      "bytes": 3799,
+      "sha256": "aa484193310bafef545c5d8d1c9d3e6f400a2e07a55f632469bd3b8a8f9e2a19"
+    },
+    {
+      "path": "src/canvas-context-menu.js",
+      "bytes": 7404,
+      "sha256": "3b98202e9014875c29b8ddf5024662fedb835553ec3feeffba6b8296cb7fcde7"
+    },
+    {
+      "path": "src/draggable-panel.js",
+      "bytes": 3102,
+      "sha256": "effa420d24eb07e808915c59cf276ca197014b7ed8a19dd8321b7cfd6605defe"
+    },
+    {
+      "path": "src/drawing-preview.js",
+      "bytes": 3441,
+      "sha256": "7102fe545aa59b208bc322df4eb9ee9e81341561fed30007fe714a9d02458196"
+    },
+    {
+      "path": "src/experience.css",
+      "bytes": 1576,
+      "sha256": "97b2b2b352c5d132c7287b6bd88dcf4c60e03b6c12d02b34d47859c947b924b0"
+    },
+    {
+      "path": "src/experience.js",
+      "bytes": 2000,
+      "sha256": "2449597a09edeba462679d5bda96bc4ae89de16efad92369888fe79585fb28b4"
+    },
+    {
+      "path": "src/geometry-properties.js",
+      "bytes": 5069,
+      "sha256": "10da661b799fc8e18325043e3eb085070f2ce04db6445f2891df49208c0e1317"
+    },
+    {
+      "path": "src/issue-groups.js",
+      "bytes": 2354,
+      "sha256": "367fe3934c3035d341c160c0a37a35682ab6bb3ce0aba3393453f68e2e2ec490"
+    },
+    {
+      "path": "src/issue-marker-tooltip.js",
+      "bytes": 2734,
+      "sha256": "9c6d05762cde61662982a75e5b71d1b00529ac4e100a16f12662bdc1771f1493"
+    },
+    {
+      "path": "src/job-polling.js",
+      "bytes": 1207,
+      "sha256": "10f31d8de51ba50fb49d5b1425327662007f3d2d0d5157c4f48bd1bfd7170ba2"
+    },
+    {
+      "path": "src/job-preview.js",
+      "bytes": 2506,
+      "sha256": "620b82da144aef3634de04a2bd95d39622d5146884fa0ed527d39fcab445a49d"
+    },
+    {
+      "path": "src/job-result-codec.js",
+      "bytes": 2722,
+      "sha256": "1a04bd19f8651056244784ba62f6945ef91a70dda7ca87e3475aa963f32d2fa8"
+    },
+    {
+      "path": "src/layout-alternatives.js",
+      "bytes": 2705,
+      "sha256": "7f43b124dece279f89a1f09796ecdead521daef4eaffaadf870515f29ffbdbdf"
+    },
+    {
+      "path": "src/layout-result-preview.js",
+      "bytes": 2854,
+      "sha256": "78f723b13382fee3ed828140ee97eb79ed8269b1894e2510ef869bc720e76f66"
+    },
+    {
+      "path": "src/limits.js",
+      "bytes": 95,
+      "sha256": "1e27850124e1e73e81ffde1107b534571492bd627e5f1cb3a1db4c57a2b428ff"
+    },
+    {
+      "path": "src/main.js",
+      "bytes": 139,
+      "sha256": "3f3d21c21a5f095bda826fd0277f20d45a63bb619a1a2e6fcbb3723a4b7bf03a"
+    },
+    {
+      "path": "src/metric-adjustments.js",
+      "bytes": 958,
+      "sha256": "eea3f9cb3bd71292ceb49ab1bd83695c09ca8ac294468ad4d0e788a8b4f1c6d0"
+    },
+    {
+      "path": "src/names.js",
+      "bytes": 385,
+      "sha256": "73c9962ecf556f84dc8a15f1f7c6f1e902393c0aed8f2c9733e2b924522c322b"
+    },
+    {
+      "path": "src/parking-array.js",
+      "bytes": 1678,
+      "sha256": "0701d313e1276ed9e4aa4c8955495c7edfd0b9b4b3af0b34b359a812db2c2748"
+    },
+    {
+      "path": "src/road-centerline.js",
+      "bytes": 756,
+      "sha256": "0eea0a28d1a6ad6d3732c48d9dc49936ed7647624ea5440fd50418fccf5899e0"
+    },
+    {
+      "path": "src/route-failure-details.js",
+      "bytes": 617,
+      "sha256": "02de69743d304deed3fd40e0dbd48aa1cb468cb352f430dbde721d822d36f209"
+    },
+    {
+      "path": "src/routing-options-dialog.js",
+      "bytes": 4668,
+      "sha256": "4328110fa07e4a270420f9e0e5891e3e9b998aa2f8890e6290560be493e61d02"
+    },
+    {
+      "path": "src/selection-properties.js",
+      "bytes": 4084,
+      "sha256": "3f7dec3c2ac629794c5b0fea2dc140b6aef3645692fb939d53a583edd1d11720"
+    },
+    {
+      "path": "src/selection-values.js",
+      "bytes": 680,
+      "sha256": "a63111fff26c9b5e95ab8243f9f69f1b0920d576c3cfed0121585b089cc965a3"
+    },
+    {
+      "path": "src/shape-appearance.js",
+      "bytes": 6778,
+      "sha256": "ae086175f331a0a84c9c6945d74b71c5a643b8f0bbe1443efc7bb691370bee85"
+    },
+    {
+      "path": "src/shape-format-panel.js",
+      "bytes": 6024,
+      "sha256": "a61c1d22e043efeefc013d84a458f29a054a93341969e9f0dd8b2bd4aaca6fec"
+    },
+    {
+      "path": "src/styles.css",
+      "bytes": 95153,
+      "sha256": "e3a8a25af8cb3e719e1c033dd7e7ced8874e593267659d9489307e6f2a41cf77"
+    },
+    {
+      "path": "server/api.js",
+      "bytes": 7528,
+      "sha256": "b6f915ae7789ba25f8a95fe46b154db67df55f9590f49ac8b1cf486d93245cfd"
+    },
+    {
+      "path": "server/boundary-groups.js",
+      "bytes": 10190,
+      "sha256": "66a6b3a89203de179bc063d5c356241f98b40ca27f5c8bcb258035611da47bf7"
+    },
+    {
+      "path": "server/calculation-budget.js",
+      "bytes": 1603,
+      "sha256": "c3dd954bb95629e75b4b0078a23e178264faf6976a8222a637b5a884f231478c"
+    },
+    {
+      "path": "server/calculation-monitor.js",
+      "bytes": 2986,
+      "sha256": "e79744f509006cb33a7f82884f97dc59cca8c89b120281f525cb7b6dbaa3e9ac"
+    },
+    {
+      "path": "server/drawing.js",
+      "bytes": 6879,
+      "sha256": "59c99a70282ea99ad5839d1e87cbf8db4ba0f348fe64aa73b85524f5825ed2e2"
+    },
+    {
+      "path": "server/dwg-backend.js",
+      "bytes": 2934,
+      "sha256": "f04798fbbe37b6316cc4d393e873eea27a17165883d8c94308109fdff9e66e47"
+    },
+    {
+      "path": "server/dwg.js",
+      "bytes": 11411,
+      "sha256": "2ea4f04a5ffeeb03267ef74c859d43d3a3b12901ec071d75b4094e0adb96ce02"
+    },
+    {
+      "path": "server/engine.js",
+      "bytes": 20745,
+      "sha256": "09df5ea0fa3138e0c0da3a051416c49e648673a56f9702e829a7bbec952cafc0"
+    },
+    {
+      "path": "server/geometry.js",
+      "bytes": 15874,
+      "sha256": "b2726eee33b59849513decf162970af5bdf6dfc518722f7e42d3a7acd2454ddf"
+    },
+    {
+      "path": "server/index.js",
+      "bytes": 2749,
+      "sha256": "4e61a4e119a8c151b0bd7bacba65e951a7ef7c8fdf60b2a03a0aa6f005475dfb"
+    },
+    {
+      "path": "server/job-retention.js",
+      "bytes": 2778,
+      "sha256": "b24cc068005589f6b271060d2eb4a07673908b2c7513081a4a771937d47b3fc8"
+    },
+    {
+      "path": "server/job-worker.js",
+      "bytes": 4065,
+      "sha256": "c3c1a93db71c2b42700e3db8833db84c062a6e91c70a79e3fdeb1ecbd2e76297"
+    },
+    {
+      "path": "server/jobs.js",
+      "bytes": 12058,
+      "sha256": "4d21775d427d7ef26957dcefc2d424b8d8d7e50ffe8b48760b715c97d4511f80"
+    },
+    {
+      "path": "server/layout-alternatives.js",
+      "bytes": 4190,
+      "sha256": "5381704cc9daba81bc988d38bf5dbb912bbf7e7058d737a19c4d50525d0110b0"
+    },
+    {
+      "path": "server/layout.js",
+      "bytes": 12482,
+      "sha256": "e9cc5e7967373eab729d5cd96ad39a3419242b2a58d41dc4ace507bfd7ed10fc"
+    },
+    {
+      "path": "server/model.js",
+      "bytes": 2645,
+      "sha256": "5c7394e9750fd6109a44a21470ae01cf70c2a5f101c7b3b42e28108b3071578f"
+    },
+    {
+      "path": "server/parking-access.js",
+      "bytes": 4830,
+      "sha256": "600144f04527e200356a9085983f1124031c048c779b37f9335fe7f51a037357"
+    },
+    {
+      "path": "server/parking-row-alignment.js",
+      "bytes": 7238,
+      "sha256": "e487d5fb5244fc03b7800776e895ac46752e940139592bee2012d40337aa43f9"
+    },
+    {
+      "path": "server/references.js",
+      "bytes": 5065,
+      "sha256": "db0bdb0f609702f5b751b862063b9b308369ab25ce96a39fe4559e558a1194f1"
+    },
+    {
+      "path": "server/road-chain-layout.js",
+      "bytes": 10474,
+      "sha256": "89f83e5b81124d88ab70c7ff77544153504927a4e40d6d0670c5b69cd4a6fb56"
+    },
+    {
+      "path": "server/roads.js",
+      "bytes": 8436,
+      "sha256": "82b782eccf462533e0c95a8fbc738d56e9e9711f6f877d9da9f37023de5868ea"
+    },
+    {
+      "path": "server/route-candidates.js",
+      "bytes": 3413,
+      "sha256": "64a1c525efd30e87899ec9a00f3085c83078eb3c778e209927aef314af5fc081"
+    },
+    {
+      "path": "server/route-geometry.js",
+      "bytes": 7318,
+      "sha256": "d1fdbc67563acb6bd36aefa35f8a9e71565e8df570a81fac10eae998f86a862e"
+    },
+    {
+      "path": "server/routing.js",
+      "bytes": 11527,
+      "sha256": "9731df0a28bfa0b92d33e9814003222f2285bfa57dbfead206853e819e0c45d0"
+    },
+    {
+      "path": "server/statistics.js",
+      "bytes": 9482,
+      "sha256": "c86441dd17895cc11a81baa09ec0810d165fb3ea7ce7a289384cea7b0e02f633"
+    },
+    {
+      "path": "server/storage-maintenance.js",
+      "bytes": 7271,
+      "sha256": "c2a03b3d8cc84cfc0af630f8478bd3928183a6e4ccdbdce949934bbe744d1019"
+    },
+    {
+      "path": "server/storage.js",
+      "bytes": 3115,
+      "sha256": "7964854c46fcbf517f84a58dcd1d57b17a9fd1f0613ee9ac701f713aa78b42b4"
+    },
+    {
+      "path": "server/store.js",
+      "bytes": 7392,
+      "sha256": "b10cab0f391737d744fe56e9d442717151f11e494a8844bb140ec9cd64fd3e9d"
+    },
+    {
+      "path": "server/workers/ezdxf_worker.py",
+      "bytes": 20095,
+      "sha256": "324c663a2ff1bdedb2c87defee5eda189ed54701443d3be6c7d7c4d8f5ffc08c"
+    },
+    {
+      "path": "public/theme-boot.js",
+      "bytes": 145,
+      "sha256": "2d5ffb63668d8fd42b53522980bac6d9289428852d58e00e7b2cd689e08431db"
+    },
+    {
+      "path": "public/theme-toggle.js",
+      "bytes": 1097,
+      "sha256": "063075e04f3584ae69efa5471eee0146a0556fa63a68617699582e8fd5ff290f"
+    },
+    {
+      "path": "resources/template/manifest.json",
+      "bytes": 1871,
+      "sha256": "f429eb0f93deb927d4e207211044102c4bb527ee6409639f607f1e354277c5c2"
+    },
+    {
+      "path": "resources/template/template-annotation-details.json",
+      "bytes": 1367,
+      "sha256": "5b0b869af6b69e65ceebb0ccef9dab4147ff85289569ef26d6c000aeb09f70f3"
+    },
+    {
+      "path": "resources/template/template-native-styles.json",
+      "bytes": 66355,
+      "sha256": "a1002b8e56b149bcfa4d283d5c2f5b8e08095b6b267ef7ef69f94f9c98a9445d"
+    },
+    {
+      "path": "resources/template/template-scene.json",
+      "bytes": 454044,
+      "sha256": "12d4df5dea91fa6a61bc291342d42e2804be0092fbdc7b9d4f13122e3aa587a9"
+    },
+    {
+      "path": "resources/template/template-view.png",
+      "bytes": 1512682,
+      "sha256": "2c586744ffc226a8a78f5d0199b643e018f16e3a0b936fa751920ec9834794d8"
+    },
+    {
+      "path": "docs/使用说明.md",
+      "bytes": 16818,
+      "sha256": "bf0e48349d69c19fcdd5429909eae43ae78cd218d649f72b5a255de072cae915"
+    },
+    {
+      "path": "docs/停车位核心算法.md",
+      "bytes": 44921,
+      "sha256": "e27a0ba4c6d34276ef0b22ddfead858aa831189bcaf6392e18194149a68397da"
+    },
+    {
+      "path": "docs/千米地库排布性能记录.md",
+      "bytes": 3505,
+      "sha256": "f34bb78e1a94d2f5b378a11f3fef9ab6cc5d5d4e8ab70cfa5632b8a9ead27a5b"
+    },
+    {
+      "path": "docs/图纸导入导出与部署.md",
+      "bytes": 6932,
+      "sha256": "8984ee668b0eefa0fbd9cce89f67aee5a2954b3b1cbed912f00e8af61bba3e0d"
+    },
+    {
+      "path": "docs/复制与上传清单.md",
+      "bytes": 6924,
+      "sha256": "e25f7881efa15572d10f6f4a7ffaa085ecd6aba0174aacd1c21cbf5ec6059479"
+    },
+    {
+      "path": "docs/大规模结果传输与恢复.md",
+      "bytes": 3777,
+      "sha256": "e1f160798162d4a9cc1f8cbfcd6972332a8429a93f41086065a666da132573bc"
+    },
+    {
+      "path": "docs/异形地库寻路与分区排布.md",
+      "bytes": 3234,
+      "sha256": "af7b3040f10d1335ce1bd132356425b5f457d8f78188a7328668947997de3e1f"
+    },
+    {
+      "path": "docs/快速上手.md",
+      "bytes": 5460,
+      "sha256": "3cf7e09625750ef67f33a48a32975ac6a71c7e83d95c872f1b91ba26b4ee1911"
+    },
+    {
+      "path": "docs/数据存储策略与迁移.md",
+      "bytes": 4594,
+      "sha256": "d41110c15284a31a75d1da0ab502b7262bb935cd6fcf63145a1ba54b9bd9530b"
+    },
+    {
+      "path": "docs/文档目录.md",
+      "bytes": 2219,
+      "sha256": "e64d4fb1577a90a62352bbc7f1624d4c1dd8c10a15373745693e9f83e2459443"
+    },
+    {
+      "path": "docs/画布编辑说明.md",
+      "bytes": 9073,
+      "sha256": "86d86f3ec9aea1b9905037d249302851b3631ec04ac27678b51dab468ed28225"
+    },
+    {
+      "path": "docs/网页开发策略.md",
+      "bytes": 2200,
+      "sha256": "cc81db584ded4ff70b0c6916c38cc459e92b4b4cfc442ccc997674b1424a4946"
+    },
+    {
+      "path": "docs/车道串排布优化.md",
+      "bytes": 5162,
+      "sha256": "9ee113ed77c992cc6ba5f26751caefc62fbc6a6c8ea8c99e5ed50a1b2588d42e"
+    },
+    {
+      "path": "docs/迁移验证记录.md",
+      "bytes": 2935,
+      "sha256": "a76640006d44858de6ac60ff0c11add1eff10fefce85056d31f51a783421fba8"
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 880,
+      "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc"
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    {
+      "path": "licenses/scheduler-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    {
+      "path": "licenses/第三方组件说明.md",
+      "bytes": 609,
+      "sha256": "18b8d9336e309d6622c1f38aa7a09ebba9c377c085c36b9d9dca74c89c2b77e1"
+    },
+    {
+      "path": "scripts/optimize-storage.mjs",
+      "bytes": 852,
+      "sha256": "a22a3d55b212a2e75edb3916e23fc435d9100621a79a17943d02a1549ad0b06e"
+    },
+    {
+      "path": "scripts/package-source.mjs",
+      "bytes": 2516,
+      "sha256": "cc7957b2ca919115d77c115dc0396e09a77a1a531d20a70388f18fc8b5048629"
+    },
+    {
+      "path": "scripts/profile-layout.mjs",
+      "bytes": 3335,
+      "sha256": "0d135a04a52ea04a1f7dcb6324ae55d35c00ab4832c9e2ce4456b90d48b9435a"
+    },
+    {
+      "path": "tests/area-properties.mjs",
+      "bytes": 5821,
+      "sha256": "c8210b2f790de9209e018f9edf4ee2f2e5d8b71649ce70841a60c11d61d00f61"
+    },
+    {
+      "path": "tests/batch-purpose.mjs",
+      "bytes": 4356,
+      "sha256": "37dfb6dc02d5aa42199a3b406e96e520503606a9b23d8e1255a8129e708f1493"
+    },
+    {
+      "path": "tests/boundary-groups.mjs",
+      "bytes": 7052,
+      "sha256": "c764695c532ea0d17a90a87a6f3a21e0ae93e0627796fad10c31607589434bb6"
+    },
+    {
+      "path": "tests/boundary-groups.test.js",
+      "bytes": 7426,
+      "sha256": "5cc5fd118c8fa66db71465d48607f632fe647eed9e8936d2b33b4f41c97e5b1f"
+    },
+    {
+      "path": "tests/boundary-measurements.test.js",
+      "bytes": 1291,
+      "sha256": "84a86b45f5755f7051d5a9080896a2c7fcbea48eb8c9e4e3818cd31dab48dd8f"
+    },
+    {
+      "path": "tests/browser-smoke.mjs",
+      "bytes": 6306,
+      "sha256": "1d29437a1f4456690a1f10db63e18d386b85dcdfe14fd7be4bb0ecf7e4432c74"
+    },
+    {
+      "path": "tests/cad-editor.mjs",
+      "bytes": 22631,
+      "sha256": "4c495b935e55af3b9784dd10a932de0e97aea4e82947694226f209fcb4de526e"
+    },
+    {
+      "path": "tests/cad-geometry.test.js",
+      "bytes": 11356,
+      "sha256": "e630b7258c4c9e6f71ee31d31c6d5ead8a1e26bc12faba8c1183c7396e1e19bb"
+    },
+    {
+      "path": "tests/cad-import-settings.mjs",
+      "bytes": 5527,
+      "sha256": "cddc02e008b01d1279c973f29af2797a3bfd141b846fa05b83f5d978f5979b9a"
+    },
+    {
+      "path": "tests/cad-import.test.js",
+      "bytes": 1232,
+      "sha256": "4972bc4a2db4cdb76bfc1cfcea036358344eaef60c4afe05f16a5740741e364d"
+    },
+    {
+      "path": "tests/cad-scale.mjs",
+      "bytes": 6148,
+      "sha256": "7df0624ae8227fc26aaafb89614dc72ad5983ce20a387f01141922d0a48b2117"
+    },
+    {
+      "path": "tests/calculation-budget.test.js",
+      "bytes": 2513,
+      "sha256": "69e133160518d92a6fb6c7271e95da26606e6a7ace171b26ce6e4e325aaf4aed"
+    },
+    {
+      "path": "tests/calculation-monitor.test.js",
+      "bytes": 3984,
+      "sha256": "e725ba3efd13c9c3f413676bda02ed861373f275de972360407533580c2652bf"
+    },
+    {
+      "path": "tests/canvas-context-menu.mjs",
+      "bytes": 8949,
+      "sha256": "63de703601763227c5697be3aac4e39a68a6f7ca5e486e15c0b61b45e1d14d09"
+    },
+    {
+      "path": "tests/canvas-zoom.mjs",
+      "bytes": 4823,
+      "sha256": "d535b6be56c53168e9b7f805c7fcf7a5cb7ad6334063671e68042a60b9112e60"
+    },
+    {
+      "path": "tests/collision-precision.test.js",
+      "bytes": 2542,
+      "sha256": "90488cb21f5deb04bd693c29b64eddc54ff8930323e2573e0e06401426f015a6"
+    },
+    {
+      "path": "tests/core.test.js",
+      "bytes": 18932,
+      "sha256": "cd088a142efb8a91a19357c309086b544ff09acb0052c63578f071b92fb0191a"
+    },
+    {
+      "path": "tests/crossing-design-roads.test.js",
+      "bytes": 3936,
+      "sha256": "cd526bb97f4361a762c2b91b0fd0ef2b5f4b673ac196792e25f9ca4922ef86b8"
+    },
+    {
+      "path": "tests/dev-reload.mjs",
+      "bytes": 885,
+      "sha256": "76b196d4c6dbacbc398e3c88e6d48442b1f096e974eaf60fdc88e3d533fb6be0"
+    },
+    {
+      "path": "tests/draggable-job-panel.mjs",
+      "bytes": 4016,
+      "sha256": "6b3f053b6c5e6c097e05204f1db659521b519e3b4a1d476e3a797b88c675f9a8"
+    },
+    {
+      "path": "tests/drawing-preview.mjs",
+      "bytes": 4650,
+      "sha256": "97190b6df8123fdfa490cebf742d3b610b199dbd445006e4c99a1284097a308f"
+    },
+    {
+      "path": "tests/dwg-browser.mjs",
+      "bytes": 3889,
+      "sha256": "feb8057a83dc24d713328e973232987f3797f63271e13cdb38dc594c64ad20c9"
+    },
+    {
+      "path": "tests/dwg-python.test.js",
+      "bytes": 2083,
+      "sha256": "2bfafa86f45e1e82ad1503c4815f35f3fe38b6ce63710a48bf4b05ff588552be"
+    },
+    {
+      "path": "tests/dwg-roundtrip.mjs",
+      "bytes": 6255,
+      "sha256": "b11c094bd2d18c5202751b858ab3430149c39f51418f8a38c8ae96488bd89c1c"
+    },
+    {
+      "path": "tests/dwg.test.js",
+      "bytes": 5411,
+      "sha256": "b12a1cf17b3d80e885e6412e578ed116d41f1941d161936dd00479a7dbda1565"
+    },
+    {
+      "path": "tests/existing-roads.test.js",
+      "bytes": 3005,
+      "sha256": "a196c27d7057b62288a2d2243e8b1a7b2c1e5440d5fbce45da3425366e85a17a"
+    },
+    {
+      "path": "tests/geometry-properties.test.js",
+      "bytes": 5631,
+      "sha256": "f6b5e818e5bafaf1c011d8a63ed84a4724f703bc0d25ddb59e23b29638f6c4ef"
+    },
+    {
+      "path": "tests/inspector-toolbar.mjs",
+      "bytes": 3046,
+      "sha256": "877f908b06f0a589e2d9bc7a137f473933e4d6430768624bb2cf720bdc7ee636"
+    },
+    {
+      "path": "tests/issue-groups.mjs",
+      "bytes": 4516,
+      "sha256": "e90f988a0bdf0493cb67c1136b7b338774d1f9e43f6d1022e51492e989f613aa"
+    },
+    {
+      "path": "tests/job-polling.test.js",
+      "bytes": 1820,
+      "sha256": "58abed6de180abbe10889ee63df963b8dbd2774ca652d411a94bfa9aa2cf4e12"
+    },
+    {
+      "path": "tests/job-result-codec.test.js",
+      "bytes": 3510,
+      "sha256": "20fe79ffad48cb27734bbfbca304889139813ed8b89750e8bb02c9b5a2439c08"
+    },
+    {
+      "path": "tests/large-layout-delivery.mjs",
+      "bytes": 5169,
+      "sha256": "e048f7d84a00a4f2b4f2abce531091bf1edcd7a9486d9134972cf9c4dba90942"
+    },
+    {
+      "path": "tests/layout-alternatives.test.js",
+      "bytes": 4532,
+      "sha256": "be80971fda07d82684121881e1aa5b883a702e82f2aac84401314baef8ab60b1"
+    },
+    {
+      "path": "tests/layout-result-preview.mjs",
+      "bytes": 7306,
+      "sha256": "ae84a49b8620acae6c04aaf4005ad76ccc35d5f768083e68c3b61adbc1da6f28"
+    },
+    {
+      "path": "tests/linear-array.mjs",
+      "bytes": 3731,
+      "sha256": "6f3f0cdfd801514270a3de70a295086d48245193bb01d639b4840b34926fc520"
+    },
+    {
+      "path": "tests/local-application.test.js",
+      "bytes": 4626,
+      "sha256": "7e1b1d8e39a4522c66f83e07514914889dc4c1982edbaa7351ca558b8aaf5410"
+    },
+    {
+      "path": "tests/local-routes.mjs",
+      "bytes": 5793,
+      "sha256": "61594ad06115646242b1767883599bfaeff745344d5ec2bb61a04882ee5c1175"
+    },
+    {
+      "path": "tests/parking-access.test.js",
+      "bytes": 6863,
+      "sha256": "031324be1a5620c565b1ab7964719bff9088955a6d473df3bfb2afa077366879"
+    },
+    {
+      "path": "tests/parking-array.test.js",
+      "bytes": 1702,
+      "sha256": "81d6a920e791c33c3d3474523d0ac912086adf7ed2aead123033b0dc90a546e2"
+    },
+    {
+      "path": "tests/parking-grips.mjs",
+      "bytes": 3943,
+      "sha256": "831bc503541916efdb247f86d926b6dc86112a02c7b9d3c935f0f1f101bd60ce"
+    },
+    {
+      "path": "tests/parking-row-alignment.test.js",
+      "bytes": 7193,
+      "sha256": "4e3665aa47e887a06da3fcf25e2a194505e6868102cafdc7ecab99b86227cece"
+    },
+    {
+      "path": "tests/parking-row-start.test.js",
+      "bytes": 2510,
+      "sha256": "2f872d84722fc4e3c79a87c8b533d491183c189da456d38340fe4ea9053fa67b"
+    },
+    {
+      "path": "tests/project-management.mjs",
+      "bytes": 6537,
+      "sha256": "859ef6fddbbcbe9d6e4294edfb3fc441611160c8d68479c5b5847a9f05471001"
+    },
+    {
+      "path": "tests/ribbon-idle.mjs",
+      "bytes": 3923,
+      "sha256": "6a569d59945f166b7c9d7f4cd7e507d657c28689ce96d71f515a7c7d0462574d"
+    },
+    {
+      "path": "tests/ribbon-layout.mjs",
+      "bytes": 2847,
+      "sha256": "facd9770ef4215fca0ce044b12aeac8a4ed56084258b07688fbe1745b6668253"
+    },
+    {
+      "path": "tests/road-chain-layout.test.js",
+      "bytes": 6894,
+      "sha256": "7b5e9d6e1d75c03e996463fa3df10b83a23bf63e4908f3c8ec3cec64a389fc61"
+    },
+    {
+      "path": "tests/route-failures.mjs",
+      "bytes": 3375,
+      "sha256": "3d572949f5c6f87d77f4f9eb07d6a20c48c2a4710822b6bab0b35be1262da5af"
+    },
+    {
+      "path": "tests/route-geometry.test.js",
+      "bytes": 9064,
+      "sha256": "5cbe6a59ee0f79bc16f86601c94ce2bd13ae4faa5bea8bd29b9cef64674aff51"
+    },
+    {
+      "path": "tests/route-optimization.test.js",
+      "bytes": 3599,
+      "sha256": "7721c2af13ea84bd5864fbf2fa184d37694f9ddc89b10ffd9c1699d72049b100"
+    },
+    {
+      "path": "tests/routing-dimensions.test.js",
+      "bytes": 2113,
+      "sha256": "e3fa9547dc252f1792078b7b81e7a324fe19044d22977c3325980be7acc93dbc"
+    },
+    {
+      "path": "tests/routing-speed.test.js",
+      "bytes": 3064,
+      "sha256": "472e374f2fb2b8d4261a58b632528948406784dfc7f4c529cf627359a3b16081"
+    },
+    {
+      "path": "tests/routing.test.js",
+      "bytes": 6008,
+      "sha256": "809b2714a68d20f3e21f0b20a5f2c0f661d89afcfe24a293c182df55c3f671d0"
+    },
+    {
+      "path": "tests/selection-properties.mjs",
+      "bytes": 8145,
+      "sha256": "b213b311abf94d43acf07c33335a947b3349e561b618863fa169acc24a7a6afb"
+    },
+    {
+      "path": "tests/selection-properties.test.js",
+      "bytes": 2371,
+      "sha256": "0eefbd43458754220de5ce7dfa21929b4c1d4ac78f61f0e7b565d516910d0eef"
+    },
+    {
+      "path": "tests/shape-appearance.test.js",
+      "bytes": 2884,
+      "sha256": "462cc11c10226e34fb1da3bd7e4a1205f2187229aab23d4d5438dbf794aa39e2"
+    },
+    {
+      "path": "tests/shape-format.mjs",
+      "bytes": 7718,
+      "sha256": "319709631a07755ccf2f58b5c92c017f6e54a959d65b9f5a85531b1193cd9a97"
+    },
+    {
+      "path": "tests/storage.test.js",
+      "bytes": 6726,
+      "sha256": "238ac0c08b5a7505741d16c7899a9fbdb113a63bf8b6d27080dbb82d52798714"
+    },
+    {
+      "path": "tests/temporary-region-check.test.js",
+      "bytes": 3651,
+      "sha256": "d533fb4550aa4e14c4c64688fd1c2edfe16d2bc55a735ea34e590fbb8c261152"
+    },
+    {
+      "path": "tests/test_cad_worker.py",
+      "bytes": 11340,
+      "sha256": "5f94cd9dc1e56c534483045def59872657e0c94ca7d2e1d7e32cb72206459c7e"
+    },
+    {
+      "path": "tests/tower-routing.test.js",
+      "bytes": 3374,
+      "sha256": "2c0fadec361faa216c9e86126580fcb7431c50b9b0989a5c2fcc0eb4625a05b7"
+    },
+    {
+      "path": "tests/type-properties.mjs",
+      "bytes": 4706,
+      "sha256": "0de9ebf259505e1aa251f25c0e013f25d027bd89db494f97b1ce1178ae57ff68"
+    },
+    {
+      "path": "tools/setup-cad.ps1",
+      "bytes": 1680,
+      "sha256": "88ebe672f84a84ae21f6b9cf05b9028f3be7e0f672b7b68fb948b212b2ad0d82"
+    },
+    {
+      "path": "tools/verify-legacy.mjs",
+      "bytes": 6886,
+      "sha256": "0cdffa03b8acbd5a30f685dd883c1a11ca10b1dcbcf65b1787c486df5adddad8"
+    }
+  ]
+}

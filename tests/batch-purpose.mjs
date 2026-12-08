@@ -1,0 +1,73 @@
+import { chromium, expect } from "@playwright/test";
+import assert from "node:assert/strict";
+import express from "express";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { createApi, errorHandler } from "../server/api.js";
+import { shape } from "../server/model.js";
+
+const root = path.resolve(import.meta.dirname, "..");
+const dataRoot = fs.mkdtempSync(path.join(os.tmpdir(), "parking-batch-purpose-"));
+const app = express(), api = createApi({ root, dataRoot });
+app.use("/api", api.api);
+app.use(express.static(path.join(root, "dist")));
+app.use(errorHandler);
+const project = api.store.create("批量用途测试"), scheme = project.schemes[0];
+const lines = [0, 4000, 8000].map((y, i) => shape({ kind: "cad-line", closed: false, locked: i === 2, points: [{ x: 0, y }, { x: 6000, y }] }));
+const areas = [0, 6000, 12000].map((y, i) => shape({ kind: i === 1 ? "obstacle" : "region", locked: i === 2, points: [{ x: 20000, y }, { x: 24000, y }, { x: 24000, y: y+4000 }, { x: 20000, y: y+4000 }] }));
+scheme.shapes = [...lines, ...areas];
+api.store.write(project);
+const server = app.listen(0, "127.0.0.1");
+let browser;
+try {
+  browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || "C:/Program Files/Google/Chrome/Application/chrome.exe", headless: true });
+  const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+  const errors = [];
+  page.on("pageerror", error => errors.push(error.message));
+  await page.goto(`http://127.0.0.1:${server.address().port}/?project=${project.id}&scheme=${scheme.id}`);
+  const canvas = page.locator(".drawing-canvas > canvas");
+  await canvas.waitFor({ state: "visible" });
+  await page.waitForFunction(() => JSON.parse(document.querySelector(".drawing-canvas > canvas").dataset.cadView).s !== 0.0075);
+  const click = async (object, options = {}) => {
+    const view = JSON.parse(await canvas.getAttribute("data-cad-view"));
+    const center = object.points.reduce((p, q) => ({ x: p.x + q.x/object.points.length, y: p.y + q.y/object.points.length }), { x: 0, y: 0 });
+    await canvas.click({ position: { x: view.x + center.x*view.s, y: view.y - center.y*view.s }, ...options });
+  };
+  const menu = page.getByRole("dialog", { name: "图元快捷操作" });
+  const select = async objects => {
+    await page.keyboard.press("Escape");
+    for (let i = 0; i < objects.length; i++) await click(objects[i], { modifiers: i ? ["Shift"] : [] });
+    await click(objects[0], { button: "right" });
+    await expect(menu).toBeVisible();
+  };
+  const saved = () => api.store.scheme(project.id, scheme.id).shapes;
+  const save = () => page.locator("#ribbon-panel").getByRole("button", { name: "保存方案", exact: true }).click();
+  await select(lines);
+  await expect(menu.getByRole("combobox", { name: "线条用途", exact: true })).toBeVisible();
+  await menu.getByRole("combobox", { name: "线条用途", exact: true }).selectOption("road");
+  await save();
+  await expect.poll(() => saved().find(x => x.id === lines[0].id).kind).toBe("road");
+  assert.equal(saved().find(x => x.id === lines[1].id).kind, "road");
+  assert.deepEqual(saved().find(x => x.id === lines[2].id), lines[2]);
+  assert.deepEqual(saved().find(x => x.id === lines[0].id).points, lines[0].points);
+  await select(areas);
+  const purpose = menu.getByRole("combobox", { name: "区域用途", exact: true });
+  await expect(purpose).toHaveValue("");
+  await purpose.selectOption("equipment");
+  await save();
+  await expect.poll(() => saved().find(x => x.id === areas[0].id).kind).toBe("equipment");
+  assert.equal(saved().find(x => x.id === areas[1].id).kind, "equipment");
+  assert.deepEqual(saved().find(x => x.id === areas[2].id), areas[2]);
+  await select([lines[0], areas[0]]);
+  await expect(menu.getByRole("combobox", { name: "线条用途", exact: true })).toHaveCount(0);
+  await expect(menu.getByRole("combobox", { name: "区域用途", exact: true })).toHaveCount(0);
+  assert.deepEqual(errors, []);
+  console.log("Batch line/area purpose changes, mixed-selection restriction, locked-object protection and geometry preservation passed.");
+} finally {
+  await browser?.close();
+  await api.jobs.close();
+  server.closeAllConnections();
+  await new Promise(resolve => server.close(resolve));
+  fs.rmSync(dataRoot, { recursive: true, force: true });
+}
